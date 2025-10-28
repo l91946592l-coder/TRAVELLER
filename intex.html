@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Log: 2030 맞춤형 여행 인사이트</title>
+    <style>
+        /* 미니멀 & 심플 디자인 기본 설정 */
+        body {
+            font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #fcfcfc; /* 거의 흰색 배경 */
+            color: #333;
+        }
+
+        /* 전문성과 신뢰성을 높이는 헤더 */
+        header {
+            background-color: #ffffff;
+            border-bottom: 3px solid #1abc9c; /* 포인트 색상: 민트/터키색 */
+            padding: 25px 5%;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            color: #2c3e50; /* 어두운 네이비 계열로 신뢰성 강조 */
+            margin: 0;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+        }
+
+        header p {
+            font-size: 1.1em;
+            color: #7f8c8d;
+            margin-top: 8px;
+        }
+
+        /* 본문 컨테이너 */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 5%;
+        }
+
+        /* 섹션 제목 */
+        h2 {
+            font-size: 1.9em;
+            color: #1abc9c;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 10px;
+            margin-bottom: 35px;
+            font-weight: 700;
+        }
+
+        /* 정보 카드 레이아웃: 유연한 그리드 */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        /* 개별 정보 카드 (블로그 포스트 스타일) */
+        .info-card {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            overflow: hidden;
+            transition: box-shadow 0.3s;
+        }
+
+        .info-card:hover {
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* 이미지 플레이스홀더 (데모) - 실제 이미지 경로로 교체 필요 */
+        .info-image {
+            width: 100%;
+            height: 200px;
+            background-color: #dbe4e6; /* 이미지 로딩 전 배경색 */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #5d6d7e;
+            font-size: 1.1em;
+            font-weight: 600;
+            border-bottom: 1px solid #c8d6e5;
+            object-fit: cover; /* 이미지가 잘리지 않고 채워지도록 */
+        }
+
+        /* 정보 콘텐츠 */
+        .info-content {
+            padding: 20px;
+        }
+
+        .info-content h3 {
+            font-size: 1.4em;
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #2c3e50;
+            line-height: 1.3;
+            font-weight: 700;
+        }
+
+        .info-content p {
+            font-size: 0.95em;
+            color: #555;
+            margin-bottom: 15px;
+            height: 70px; /* 텍스트 높이 고정 */
+            overflow: hidden;
+        }
+
+        .info-meta {
+            font-size: 0.85em;
+            color: #95a5a6;
+            margin-top: 15px;
+            border-top: 1px dashed #ecf0f1;
+            padding-top: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .info-content a {
+            color: #1abc9c;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        /* 푸터 */
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+            border-top: 1px solid #ecf0f1;
+            color: #95a5a6;
+            font-size: 0.9em;
+            background-color: #f4f6f6;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🗺️ TRAVELLER'S CHOICE</h1>
+        <p>2030 세대를 위한 **실용적이고 트렌디한** 여행 정보 큐레이션</p>
+    </header>
+
+    <div class="container">
+        
+        <h2>🌟 2025년 핫플레이스: 국내 주말 여행 TOP</h2>
+        <div class="info-grid">
+            
+            <div class="info-card">
+                <img src="https://picsum.photos/id/1018/400/200" alt="전주 한옥마을 풍경" class="info-image">
+                <div class="info-content">
+                    <h3>하루가 모자란 맛의 도시 '전주': 먹방과 한옥의 조화</h3>
+                    <p>먹방 천국 전주는 20대에게 특히 사랑받는 도시입니다. 한옥마을의 감성과 비빔밥, 콩나물국밥, 수제 맥주까지 맛과 분위기를 모두 만족시키는 주말 1박 2일 여행지로 강력 추천됩니다.</p>
+                    <div class="info-meta">
+                        <span>출처: 여행콩닥 블로그</span>
+                        <span>2025.04.17</span>
+                    </div>
+                    <a href="#" target="_blank">블로그 리뷰 보기 →</a>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <img src="https://picsum.photos/id/1047/400/200" alt="경주 대릉원 야경" class="info-image">
+                <div class="info-content">
+                    <h3>전통 위에 덧입힌 '힙한 감성 경주': 야경과 핑크뮬리</h3>
+                    <p>경주는 예전보다 훨씬 젊어졌습니다. 대릉원과 안압지의 판타지 같은 야경, 핑크뮬리 시즌의 핑크빛 물결이 힙한 분위기를 만듭니다. KTX로 2시간 10분 거리라 주말 여행에 안성맞춤입니다.</p>
+                    <div class="info-meta">
+                        <span>출처: 여행콩닥 블로그</span>
+                        <span>2025.04.17</span>
+                    </div>
+                    <a href="#" target="_blank">블로그 리뷰 보기 →</a>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <img src="https://picsum.photos/id/1043/400/200" alt="부산 해운대 블루라인파크" class="info-image">
+                <div class="info-content">
+                    <h3>2025 부산 20대 놀거리 총정리: 실내/실외 데이트 코스</h3>
+                    <p>장마에도 끄떡없는 엑스더스카이, 전포 카페거리부터 낭만 가득한 해운대 블루라인파크, 요트 체험까지! 20대 청춘들이 즐길 수 있는 부산의 최신 데이트 및 놀거리 정보를 모았습니다.</p>
+                    <div class="info-meta">
+                        <span>출처: KKday 블로그</span>
+                        <span>2025.04.17</span>
+                    </div>
+                    <a href="#" target="_blank">블로그 리뷰 보기 →</a>
+                </div>
+            </div>
+            
+            <div class="info-card">
+                <img src="https://picsum.photos/id/400/400/200" alt="깔끔하게 정리된 캐리어" class="info-image">
+                <div class="info-content">
+                    <h3>미니멀리스트처럼 짐 싸고 여행하는 방법 (Feat. 비움의 미학)</h3>
+                    <p>적은 짐으로 가볍게 여행을 떠나고 싶은 2030세대를 위한 미니멀 짐 싸기 팁! 티셔츠, 속옷 등 카테고리별로 짐의 개수를 최소화하고 마음도 정리하는 여행 노하우를 소개합니다.</p>
+                    <div class="info-meta">
+                        <span>출처: Hostelworld 블로그</span>
+                        <span>2025.07.12</span>
+                    </div>
+                    <a href="#" target="_blank">블로그 리뷰 보기 →</a>
+                </div>
+            </div>
+
+        </div>
+        
+        <br>
+        
+        <h2>✨ 취향 저격 테마 여행: 나만의 방식을 찾다</h2>
+        <div class="info-grid">
+            
+            <div class="info-card">
+                <img src="https://picsum.photos/id/292/400/200" alt="원주 소금산 출렁다리" class="info-image">
+                <div class="info-content">
+                    <h3>도시를 벗어난 힐링: 강원도 원주 1박 2일 코스</h3>
+                    <p>편안한 숲속에서 쉬고 싶다면 강원도 원주가 답입니다. 치악산과 백운산의 푸르름을 만끽하거나, 짜릿함을 원한다면 소금산 그랜드밸리의 출렁다리를 건너보는 스릴도 즐길 수 있습니다.</p>
+                    <div class="info-meta">
+                        <span>출처: 스카이스캐너</span>
+                        <span>2025.07.12</span>
+                    </div>
+                    <a href="#" target="_blank">자세한 정보 보기 →</a>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <img src="https://picsum.photos/id/238/400/200" alt="담양 죽녹원 대나무숲" class="info-image">
+                <div class="info-content">
+                    <h3>30대가 가장 많이 찾는 곳은? 담양 죽녹원 & 메타프로방스</h3>
+                    <p>한국관광 데이터랩 분석 결과, 30대 인기 관광지 1순위는 담양 죽녹원입니다. 대나무 숲의 고즈넉함과 이국적인 메타프로방스까지, 힐링과 감성 모두를 잡는 담양 여행 코스를 소개합니다.</p>
+                    <div class="info-meta">
+                        <span>출처: 한국관광 데이터랩</span>
+                        <span>2025.08.10</span>
+                    </div>
+                    <a href="#" target="_blank">데이터 분석 보기 →</a>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <img src="https://picsum.photos/id/10/400/200" alt="유럽 배낭여행 풍경" class="info-image">
+                <div class="info-content">
+                    <h3>[인터뷰] 한 달 살기 도전! 유럽 배낭여행 꿀팁 대방출</h3>
+                    <p>유럽 한 달 살기를 성공적으로 마친 20대 여행자의 생생한 후기. 예산 관리, 숙소 예약 노하우, 현지 맛집 추천까지! 당신의 유럽 여행을 위한 모든 것이 담겨 있습니다.</p>
+                    <div class="info-meta">
+                        <span>출처: 트래블 매거진</span>
+                        <span>2025.09.01</span>
+                    </div>
+                    <a href="#" target="_blank">인터뷰 전문 보기 →</a>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <img src="https://picsum.photos/id/194/400/200" alt="해변의 파라솔과 바다" class="info-image">
+                <div class="info-content">
+                    <h3>휴양과 힐링의 끝판왕: 동남아시아 리조트 완전 정복</h3>
+                    <p>복잡한 도심을 벗어나 편안한 휴양을 꿈꾸는 당신을 위한 동남아시아 최고급 리조트 가이드. 가성비부터 럭셔리까지, 인피니티 풀과 스파로 완벽한 힐링을 선사할 리조트를 소개합니다.</p>
+                    <div class="info-meta">
+                        <span>출처: Vacation Hub</span>
+                        <span>2025.09.15</span>
+                    </div>
+                    <a href="#" target="_blank">리조트 추천 보기 →</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Travel Log. All rights reserved. | **여행에 대한 궁금증, 댓글로 문의하세요!**</p>
+    </footer>
+
+</body>
+</html>
